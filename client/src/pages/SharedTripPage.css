@@ -1,0 +1,10 @@
+/* Uses styles from ItineraryPage.css */
+
+.shared-banner {
+  background: var(--gradient-primary);
+  color: white;
+  padding: 0.5rem 0;
+  text-align: center;
+  font-weight: 500;
+  font-size: 0.9rem;
+}

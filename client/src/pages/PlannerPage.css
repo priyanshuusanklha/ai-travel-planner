@@ -1,0 +1,185 @@
+.py-xl {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.planner-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem;
+}
+
+.planner-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.planner-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.planner-header p {
+  color: var(--color-text-muted);
+}
+
+.planner-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dates-row {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.flex-1 { flex: 1; }
+.flex-2 { flex: 2; }
+
+/* Budget Cards */
+.budget-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.budget-card {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  border: 1px solid var(--glass-border);
+}
+
+.budget-card:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-5px);
+}
+
+.budget-card.selected {
+  border-color: var(--color-primary);
+  background: rgba(99, 102, 241, 0.1);
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.2);
+}
+
+.budget-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.budget-card h4 {
+  margin-bottom: 0.25rem;
+}
+
+.budget-card p {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+/* Pills */
+.style-travelers-row {
+  display: flex;
+  gap: 2rem;
+}
+
+.pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.pill-btn {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--glass-border);
+  color: var(--color-text);
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.pill-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.pill-btn.active {
+  background: var(--gradient-primary);
+  border-color: transparent;
+  box-shadow: 0 4px 10px rgba(99, 102, 241, 0.3);
+}
+
+.pill-sm {
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+}
+
+/* Number Input */
+.number-input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem;
+  border-radius: var(--radius-full);
+  margin-top: 0.25rem;
+}
+
+.number-input button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.number-input button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.number-input span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Submit */
+.submit-section {
+  margin-top: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--glass-border);
+}
+
+.generate-btn {
+  font-size: 1.2rem;
+  padding: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .planner-container {
+    padding: 2rem 1.5rem;
+  }
+  
+  .dates-row, .style-travelers-row {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .budget-cards {
+    grid-template-columns: 1fr;
+  }
+}
