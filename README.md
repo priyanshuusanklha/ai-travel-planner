@@ -1,3 +1,4 @@
+https://voyager-travel-planner-teal.vercel.app/
 # ✈️ AI-Powered Travel Planner (MERN Stack)
 
 An intelligent, full-stack travel planner web application built with the MERN stack (MongoDB, Express, React, Node.js) and powered by AI (Groq Llama 3.1 / Google Gemini). The app creates complete, customized daily itineraries with hotel suggestions, restaurant picks, estimated budgets, packing lists, and cultural tips.
